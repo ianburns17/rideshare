@@ -1,0 +1,20 @@
+codespaces config
+
+# Install required dependencies
+sudo apt-get update
+sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
+
+# Clone Flutter into your workspace
+git clone https://github.com/flutter/flutter.git -b stable
+
+# Add Flutter to PATH
+echo 'export PATH="$PATH:/workspaces/codespaces-blank/flutter/bin"' >> ~/.bashrc
+source ~/.bashrc
+
+# Verify Flutter
+flutter --version
+
+
+
+WEB
+flutter run -d web-server --web-port=8080 --web-hostname=0.0.0.0
